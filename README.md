@@ -28,6 +28,8 @@ repo_root/
 
 ## Data Format
 
+Please refer to data at [Google Drive link](https://drive.google.com/file/d/1fsQUa92UV9_MqcGKqDhK9Sh4JrlbblLZ/view?usp=drive_link), we follow the exact data used in [Fading to Grow: Growing Preference Ratios via Preference Fading Discrete Diffusion for Recommendation] (Neuips 2026).
+
 Each dataset directory should contain:
 
 ```text
