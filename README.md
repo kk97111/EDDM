@@ -124,8 +124,3 @@ Each run prints evaluation metrics and saves a JSON summary under:
 outputs/<dataset_name>/<mode>.json
 ```
 
-## Notes
-
-- This release focuses on the core training and ablation logic only.
-- It intentionally excludes legacy scripts, checkpoints, logs, figures, and non-essential experiments.
-- If your dataset uses a different padding token or item indexing scheme, pass the correct `--item_num`.
